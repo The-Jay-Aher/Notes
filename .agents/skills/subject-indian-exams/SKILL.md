@@ -1,6 +1,6 @@
 ---
 name: subject-indian-exams
-description: Coverage and teaching requirements for UPSC, MPSC, RBI Assistant, RBI Grade B and SEBI Grade A in this vault - syllabus areas, how to explain history, polity, economy, geography, environment, ethics and finance topics, and how to drill MCQs and mains/descriptive answer writing. Load it whenever creating, upgrading, teaching or quizzing anything for Indian government, banking or regulatory exams, including polity, modern history, Indian economy, current affairs, banking or financial awareness, together with deep-notes (writing) or teach/quiz/revise (learning).
+description: Coverage and teaching requirements for UPSC, MPSC, RBI Assistant, RBI Grade B and SEBI Grade A in this vault - syllabus areas, how to explain history, polity, economy, geography, environment, ethics and finance topics, and how to drill MCQs and mains/descriptive answer writing. Load it whenever creating, upgrading, teaching or quizzing anything for Indian government, banking or regulatory exams, including polity, modern history, Indian economy, current affairs, banking or financial awareness, together with deep-notes (writing) or teach/socratic-tutor/quiz/revise (learning).
 ---
 
 # Indian Competitive Exams: UPSC, MPSC, RBI Assistant, RBI Grade B, SEBI Grade A

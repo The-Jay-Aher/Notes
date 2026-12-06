@@ -1,6 +1,6 @@
 ---
 name: subject-devops-tools
-description: Coverage and teaching requirements for Docker, Ansible, Jenkins, Chef and Argo CD in this vault, plus the general shape to follow for Terraform, GitHub Actions and DevSecOps. Load it whenever creating, upgrading, teaching or quizzing anything about containers and images, configuration management, CI/CD pipelines, GitOps or infrastructure as code, together with deep-notes (writing) or teach/quiz/revise (learning).
+description: Coverage and teaching requirements for Docker, Ansible, Jenkins, Chef and Argo CD in this vault, plus the general shape to follow for Terraform, GitHub Actions and DevSecOps. Load it whenever creating, upgrading, teaching or quizzing anything about containers and images, configuration management, CI/CD pipelines, GitOps or infrastructure as code, together with deep-notes (writing) or teach/socratic-tutor/quiz/revise (learning).
 ---
 
 # DevOps Tools: Docker, Ansible, Jenkins, Chef, Argo CD

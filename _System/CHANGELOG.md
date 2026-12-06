@@ -1,5 +1,17 @@
 # Obsidian Setup Changelog
 
+## 2026-12-06: Unified `.agents/skills/` directory and `socratic-tutor` skill
+
+### Added
+
+- `.agents/skills/socratic-tutor/SKILL.md` and `.agents/skills/socratic-tutor/LICENSE.md`: added Jane Street's `socratic-tutor` skill (adapted from `janestreet/agent_skills`, MIT License). Keeps the full Socratic mastery loop — subskill decomposition, diagnostic placement, live 0–5 ASCII skill map, one-question-at-a-time questioning without lecturing, devil's advocate checks, strict promotion rules, interleaved review, `save state`/`resume from:`, and final mixed assessment — while scoping auto-triggers (`socratic`, `tutor me`, `drill me`, `help me master`) to avoid clashing with `teach` and `quiz`, and wiring it into `notes/`, `subject-*` skills, and `notes/revision/Learning Tracker.md`.
+
+### Changed
+
+- Moved all nine existing skills (`deep-notes`, `quiz`, `revise`, `teach`, `subject-aws`, `subject-devops-tools`, `subject-indian-exams`, `subject-kubernetes`, `subject-programming`) from `.claude/skills/` to `.agents/skills/` and removed `.claude/skills/` so the repository maintains a single cross-agent skills directory following the Agent Skills convention.
+- Updated `AGENTS.md`, `README.md`, `_System/Obsidian Setup Guide.md`, `.agents/skills/deep-notes/SKILL.md`, and the five `subject-*` skills to reference `.agents/skills/` and `socratic-tutor`.
+- Updated `.gitignore` to ignore local `.claude/` runtime state (such as `.claude/worktrees/`), `.env`/`.env.*` secret files, and OS metadata (`.DS_Store`, `Thumbs.db`, `desktop.ini`).
+
 ## 2026-11-23: Ansible added to the learning plan
 
 ### Added

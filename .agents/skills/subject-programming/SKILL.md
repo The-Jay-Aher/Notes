@@ -1,6 +1,6 @@
 ---
 name: subject-programming
-description: Coverage and teaching requirements for Competitive Programming, Java, Python, C++ and low-level design in this vault - the topic checklists, the per-algorithm explanation checklist, and how to coach problem solving without handing over solutions. Load it whenever creating, upgrading, teaching or quizzing anything about algorithms, data structures, problem solving, or the Java, Python or C++ languages, together with deep-notes (writing) or teach/quiz/revise (learning).
+description: Coverage and teaching requirements for Competitive Programming, Java, Python, C++ and low-level design in this vault - the topic checklists, the per-algorithm explanation checklist, and how to coach problem solving without handing over solutions. Load it whenever creating, upgrading, teaching or quizzing anything about algorithms, data structures, problem solving, or the Java, Python or C++ languages, together with deep-notes (writing) or teach/socratic-tutor/quiz/revise (learning).
 ---
 
 # Programming: Competitive Programming, Java, Python, C++

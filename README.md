@@ -34,19 +34,20 @@ Notes/
 │   ├── Repository/
 │   └── Scripts/
 ├── Attachments/
-├── .claude/skills/        # agent skills: teach, quiz, revise, deep-notes, subject-*
+├── .agents/skills/        # agent skills: teach, socratic-tutor, quiz, revise, deep-notes, subject-*
 ├── README.md
 ├── AGENTS.md
 └── LICENSE
 ```
 
-## Studying With Claude
+## Studying With AI Agents
 
-`AGENTS.md` makes learning the default. These skills do the work:
+`AGENTS.md` makes learning the default. All agents share one skills directory at `.agents/skills/`:
 
 | Command | What happens |
 | --- | --- |
 | `/teach <topic>` | An interactive lesson from your notes: it finds what you already know, teaches one idea at a time, asks you questions, has you explain it back, and logs your weak spots. |
+| `/socratic-tutor <topic>` | Strict Socratic tutoring to mastery (adapted from Jane Street's `socratic-tutor`): runs a diagnostic, tracks subskills on a 0–5 ASCII skill map, asks one question at a time without lecturing, plays devil's advocate, interleaves review, and finishes with a mixed assessment. |
 | `/quiz <topic>` | Retrieval practice or a mock test, with honest grading and links to the note section to re-read. |
 | `/revise` | Spaced review of whatever is due in the [Learning Tracker](notes/revision/Learning%20Tracker.md). |
 | `/deep-notes <topic>` | Create or upgrade notes to the full chapter standard. |

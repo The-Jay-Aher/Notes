@@ -218,7 +218,7 @@ notes/programming/         competitive-programming, java, python, cpp, low-level
 notes/competitive-exams/   upsc, mpsc, rbi-assistant, rbi-grade-b, sebi-grade-a
 notes/shared-foundations/  linux, networking, tools (add cloud-computing, distributed-systems, databases, security, economics, indian-polity, modern-history, programming-fundamentals when needed)
 notes/finance-trading/     foundations, strategies, governance, workbooks, study-plans, book-notes
-notes/revision/            Learning Tracker (used by teach, quiz, revise)
+notes/revision/            Learning Tracker (used by teach, socratic-tutor, quiz, revise)
 ```
 
 Create shared foundations where useful, and cross-link to them instead of repeating the same explanation badly in many places. When moving or renaming notes, update both Markdown links and Obsidian wikilinks, then run `_System/Scripts/validate_markdown_links.py`.

@@ -1,6 +1,6 @@
 ---
 name: subject-kubernetes
-description: Coverage and teaching requirements for Kubernetes Architecture, CKA and CKAD in this vault - the topic checklist, the per-object explanation checklist, the mandatory diagrams, and how to drill the hands-on exams. Load it whenever creating, upgrading, teaching or quizzing anything about Kubernetes, kubectl, kubeadm, CKA or CKAD, together with deep-notes (writing) or teach/quiz/revise (learning).
+description: Coverage and teaching requirements for Kubernetes Architecture, CKA and CKAD in this vault - the topic checklist, the per-object explanation checklist, the mandatory diagrams, and how to drill the hands-on exams. Load it whenever creating, upgrading, teaching or quizzing anything about Kubernetes, kubectl, kubeadm, CKA or CKAD, together with deep-notes (writing) or teach/socratic-tutor/quiz/revise (learning).
 ---
 
 # Kubernetes, CKA and CKAD

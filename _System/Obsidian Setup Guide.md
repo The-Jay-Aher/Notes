@@ -94,7 +94,7 @@ To use it, open one note, press `Ctrl+Alt+L`, check the diff in Obsidian Git's S
 4. Create major chapters with the **Study Chapter** template, focused explanations with **Concept Note**, exam material with **Exam Topic**, and compressed review material with **Revision Sheet**.
 5. Give new notes a few stable properties: `area`, `topic`, `status`, `source`, `version`, `created`, and `updated`.
 6. Use links for relationships and tags for broad workflow or state categories. A link says *this concept relates to that concept*; a tag says *this note belongs to this cross-vault class*.
-7. Study actively. In Claude Code, `/teach <topic>` runs a lesson, `/quiz <topic>` tests you, and `/revise` runs the spaced review of whatever is due in the Learning Tracker.
+7. Study actively. With an AI agent, `/teach <topic>` runs a guided lesson, `/socratic-tutor <topic>` drills a topic strictly to mastery with a 0–5 skill map, `/quiz <topic>` tests you, and `/revise` runs the spaced review of whatever is due in the Learning Tracker.
 8. Before you stop, commit and push from Obsidian Git so the other device gets your changes.
 
 ## Metadata Vocabulary
@@ -120,7 +120,7 @@ Set a topic's `status: mastered` only when its items have reached box 5 in the L
 - Do not place secrets, API keys, private certificates, or cloud credentials in Markdown properties or plugin `data.json` files. `data.json` files are committed and reach every device.
 - The dashboard depends on Dataview and Tasks. Its source remains readable Markdown if either plugin is temporarily disabled.
 - Plugin code (`main.js`, `styles.css`) and themes are stored in Git byte-for-byte as released (`-text` in `.gitattributes`). Never hand-edit them; update through Obsidian.
-- `.claude/` is a dot-folder, so Obsidian hides it. It holds the agent skills (teach, quiz, revise, deep-notes, subject-*), not notes.
+- `.agents/` is a dot-folder, so Obsidian hides it. It is the single shared skills directory (`teach`, `socratic-tutor`, `quiz`, `revise`, `deep-notes`, `subject-*`) used across agents, not notes.
 
 ## Troubleshooting
 

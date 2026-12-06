@@ -2,13 +2,14 @@
 
 This vault exists so its owner **learns** technical subjects, programming and competitive exams deeply. The notes are the textbook and sessions with an agent are the classroom. Success is not "a good note was written". Success is that the learner can now explain the topic, apply it, troubleshoot it and connect it to other topics.
 
-This file holds the rules that apply to every task. Detailed procedures live in skills at `.claude/skills/<name>/SKILL.md` and load only when needed. Claude Code finds them automatically, and the user can run them directly as `/teach`, `/quiz`, `/revise` or `/deep-notes`. Other agents should open the matching `SKILL.md` before starting.
+This file holds the rules that apply to every task. Detailed procedures live in one shared skills directory at `.agents/skills/<name>/SKILL.md` and load only when needed. Agents that follow the Agent Skills standard discover them automatically, and the user can invoke them directly as `/teach`, `/socratic-tutor`, `/quiz`, `/revise` or `/deep-notes`. Any agent that does not auto-discover `.agents/skills/` should open the matching `SKILL.md` before starting.
 
 ## Pick the mode, then the subject
 
 | The user wants to… | Mode | Skill |
 | --- | --- | --- |
 | learn, understand, be taught, or walk through a topic | Teach | `teach` |
+| be tutored or drilled strictly to mastery with a 0-5 skill map | Socratic tutor | `socratic-tutor` |
 | be tested, quizzed, or do MCQs or a mock test | Quiz | `quiz` |
 | revise, see what's due, or do a daily review | Spaced review | `revise` |
 | create, upgrade, expand or fix notes | Write notes | `deep-notes` |
@@ -94,7 +95,7 @@ notes/revision/   Learning Tracker (review queue and session log)
 personal/         private, non-study material
 _System/          dashboard, templates, instructions, scripts, vault changelog
 Attachments/      shared media (Obsidian is configured to use this folder)
-.claude/skills/   agent skills (hidden from Obsidian)
+.agents/skills/   agent skills (hidden from Obsidian)
 ```
 
 Filing rules and the placement test are in `README.md` and `notes/INDEX.md`. When moving or renaming notes, update both Markdown links and wikilinks, then run `_System/Scripts/validate_markdown_links.py`.

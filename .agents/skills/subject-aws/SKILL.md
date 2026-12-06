@@ -1,6 +1,6 @@
 ---
 name: subject-aws
-description: Coverage and teaching requirements for AWS Architecture, AWS Solutions Architect Associate, AWS Solutions Architect Professional and AWS Cloud Practitioner in this vault - the service checklist, the per-service explanation checklist, and how to drill scenario-based exam questions. Load it whenever creating, upgrading, teaching or quizzing anything about AWS services, AWS architecture or AWS certifications, together with deep-notes (writing) or teach/quiz/revise (learning).
+description: Coverage and teaching requirements for AWS Architecture, AWS Solutions Architect Associate, AWS Solutions Architect Professional and AWS Cloud Practitioner in this vault - the service checklist, the per-service explanation checklist, and how to drill scenario-based exam questions. Load it whenever creating, upgrading, teaching or quizzing anything about AWS services, AWS architecture or AWS certifications, together with deep-notes (writing) or teach/socratic-tutor/quiz/revise (learning).
 ---
 
 # AWS Architecture and Certifications
